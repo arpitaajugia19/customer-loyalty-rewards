@@ -1,0 +1,10 @@
+body { margin: 0; padding: 24px 16px; background: #c9a271; color: #17263c; font: 16px/1.5 "Segoe UI", sans-serif; }
+main { max-width: 380px; margin: 5vh auto; background: #fff; padding: 28px; border-top: 14px solid #17263c; }
+h1 { margin: 0 0 16px; font-size: 1.5rem; }
+label { display: block; margin-bottom: 14px; }
+input, button { box-sizing: border-box; width: 100%; padding: 10px; font: inherit; }
+input { border: 1px solid #7b8494; margin-top: 4px; }
+button { background: #17263c; color: #fff; border: 0; cursor: pointer; }
+input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #d9480f; }
+.error { color: #a61b1b; }
+.points { font-size: 3rem; font-weight: 700; margin: 0; }
